@@ -1,0 +1,5 @@
+package com.sidd.springboot.exceptions;
+
+public class ResourceNotFoundException extends RuntimeException{
+
+}

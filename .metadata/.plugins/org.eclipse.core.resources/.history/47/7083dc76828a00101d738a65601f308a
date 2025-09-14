@@ -1,0 +1,3 @@
+spring.application.name=TalentTracker-backend
+
+spring.dataosource.url=jdbc:mysql://localhost:3306/talentrakr_system?useSSL=false

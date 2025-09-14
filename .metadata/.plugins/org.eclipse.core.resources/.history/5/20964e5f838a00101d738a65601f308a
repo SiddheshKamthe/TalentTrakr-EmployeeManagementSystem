@@ -1,0 +1,5 @@
+spring.application.name=TalentTracker-backend
+
+spring.datasource.url=jdbc:mysql://localhost:3306/talentrakr_system?useSSL=false
+spring.datasource.username=root
+spring.datasource.password=sidd123

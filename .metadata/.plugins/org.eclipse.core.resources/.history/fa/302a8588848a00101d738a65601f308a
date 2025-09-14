@@ -1,0 +1,5 @@
+package com.sidd.springboot.repositories;
+
+public interface EmployeeRepository {
+
+}
